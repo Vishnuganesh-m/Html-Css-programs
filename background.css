@@ -1,0 +1,84 @@
+.dd{
+    display: flex;
+    width:100%;
+}
+p{
+    color:white;
+}
+#v1{
+  
+   width:30%;
+   height:100vh;
+   padding: 20px;
+   border:1px solid black;
+   background-color: aqua;
+    margin: 1%;
+    
+    text-align: justify;
+
+}
+#v2{
+    width:30%;
+   height:100vh;
+   padding: 20px;
+   border:1px solid black;
+    text-align: justify;
+    margin: 1%;
+    background-image: url('https://images.pexels.com/photos/1114227/pexels-photo-1114227.jpeg?cs=srgb&dl=pexels-messala-ciulla-1114227.jpg&fm=jpg');
+    background-size: 100% 100%;
+
+}
+#v3{
+    width:30%;
+    margin: 1%;
+   height:100vh;
+   padding: 20px;
+   border:1px solid black;
+   background-image: url(https://tse2.mm.bing.net/th/id/OIP.xGrTROF_Fo2sdDSie46NXgHaFw?cb=thfc1falcon&pid=ImgDet&w=184&h=143&c=7&dpr=1.3&o=7&rm=3);
+    
+    
+    text-align: justify;
+
+}
+#v4{
+       width:30%;
+    margin: 1%;
+   height:100vh;
+   padding: 20px;
+   border:1px solid black;
+    padding: 20px;
+    background: linear-gradient(45deg,red, green, blue );
+
+}
+#v5{
+       width:30%;
+    margin: 1%;
+   height:100vh;
+   padding: 20px;
+   border:1px solid black;
+    padding: 20px;
+    background:radial-gradient(rgb(0, 38, 255),rgb(155, 130, 238), rgb(125, 45, 108));
+
+}
+#v6{
+       width:30%;
+    margin: 1%;
+   height:100vh;
+   padding: 20px;
+   border:1px solid black;
+    padding: 20px;
+    background: linear-gradient(rgba(0,0,0,0.7)),url('https://tse2.mm.bing.net/th/id/OIP.xGrTROF_Fo2sdDSie46NXgHaFw?cb=thfc1falcon&pid=ImgDet&w=184&h=143&c=7&dpr=1.3&o=7&rm=3');
+    background-size: 100% 100%;
+
+}
+#v7{
+    width:30%;
+    margin: 1%;
+   height:100vh;
+   padding: 20px;
+   border:1px solid black;
+    padding: 20px;
+    overflow-y: scroll;
+    background-color: black;
+    
+}

@@ -1,0 +1,59 @@
+body{
+    background-image: url('https://static.vecteezy.com/system/resources/thumbnails/042/197/313/small_2x/ai-generated-sky-with-airplane-background-free-photo.jpg');
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+#v1{
+    display: inline-block;
+    width: 60px;
+    padding: 20px;
+}
+#v2{
+    display: inline-block;
+    width: 60px;
+    padding: 20px;
+}
+#v3{
+    display: inline-block;
+    width: 60px;
+    padding: 20px;
+}
+#v4{
+    display: inline-block;
+    width: 60px;
+    padding: 20px;
+}
+#v5{
+    display: inline-block;
+    width: 60px;
+    padding: 20px;
+}
+#v6 {
+    display: inline-block;
+    background-color: red;
+    margin: 20px;
+}
+#v7{
+    font-style: italic;
+    margin: 20px;
+}
+#v8{
+    margin: 20px;
+
+}
+#v9{
+    padding: 20px;
+    margin-top: 20px;
+}
+#v10 {
+    background-color: red;
+    margin-top: 20px;
+}
+#v11{
+    padding: 20px;
+}
+
+
+
+    
